@@ -1,2 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Math Solver</title></head><body><main><h1>Math Solver</h1><img src="Math.png" alt="Math illustration"><div><input type="file" id="file-input" accept="image/*"><button onclick="triggerUpload()">Upload Image</button><button onclick="showInputSection()">Type Out Equation</button></div><div id="input-section" style="display:none"><input type="text" id="equation-text" placeholder="Enter an equation or expression"><button onclick="solveEquation()">Solve</button></div><div id="result-box"></div></main><script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.0/dist/tesseract.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script><script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/nerdamer.core.js"></script><script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Algebra.js"></script><script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Solve.js"></script><script src="solver.js"></script></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Solver</title>
+</head>
+<body>
+    <main>
+        <h1>Math Solver</h1>
+        <img src="Math.png" alt="Math illustration">
+
+        <div>
+            <input type="file" id="file-input" accept="image/*">
+            <button onclick="triggerUpload()">Upload Image</button>
+            <button onclick="showInputSection()">Type Out Equation</button>
+        </div>
+
+        <div id="input-section" style="display: none">
+            <input
+                type="text"
+                id="equation-text"
+                placeholder="Enter an equation or expression"
+            >
+            <button onclick="solveEquation()">Solve</button>
+        </div>
+        <div id="result-box"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.0/dist/tesseract.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/nerdamer.core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Algebra.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Solve.js"></script>
+    <script src="solver.js"></script>
+</body>
+</html>
